@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34202.233
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{FCAC66A6-6164-4552-AF08-F47E285E96AE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Catalog", "Catalog", "{133564E6-3FC5-482D-96E8-23D9E473CD2F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MultiShop.Catalog", "Services\Catalog\MultiShop.Catalog\MultiShop.Catalog.csproj", "{53CEA7E5-9A40-4F2C-A13D-D878CD46E4FF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{53CEA7E5-9A40-4F2C-A13D-D878CD46E4FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53CEA7E5-9A40-4F2C-A13D-D878CD46E4FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53CEA7E5-9A40-4F2C-A13D-D878CD46E4FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53CEA7E5-9A40-4F2C-A13D-D878CD46E4FF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{133564E6-3FC5-482D-96E8-23D9E473CD2F} = {FCAC66A6-6164-4552-AF08-F47E285E96AE}
+		{53CEA7E5-9A40-4F2C-A13D-D878CD46E4FF} = {133564E6-3FC5-482D-96E8-23D9E473CD2F}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {008F78FD-CB82-4185-97AE-6769F3331430}
+	EndGlobalSection
+EndGlobal
